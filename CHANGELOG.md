@@ -3,9 +3,6 @@ All notable changes to the "psi-header" extension will be documented in this fil
 
 Report bugs, issues, suggestions at https://github.com/davidquinn/psi-header
 
-## 1.25.5 (13 December 2026)
-*__DOC__*: Maintainer notice in readme - notification of intended GitHub URL change and new maintainer.
-
 ## 1.25.4 (11 February 2026)
 *__DOC__*: Fix error in documentation around use of static variables in the `yeartoyear` function.
 
