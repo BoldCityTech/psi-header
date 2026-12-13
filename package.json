@@ -3,17 +3,17 @@
 	"displayName": "psioniq File Header",
 	"description": "Configurable file header and changes tracking.",
 	"icon": "img/psi-logo.png",
-	"version": "1.25.5",
+	"version": "1.26.0",
 	"publisher": "psioniq",
 	"license": "SEE LICENSE IN LICENSE.txt",
 	"bugs": {
-		"url": "https://github.com/davidquinn/psi-header/issues",
+		"url": "https://github.com/BoldCityTech/psi-header/issues",
 		"email": "info@psioniq.uk"
 	},
-	"homepage": "https://github.com/davidquinn/psi-header/blob/main/README.md",
+	"homepage": "https://github.com/BoldCityTech/psi-header/blob/main/README.md",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/davidquinn/psi-header"
+		"url": "https://github.com/BoldCityTech/psi-header"
 	},
 	"engines": {
 		"vscode": "^1.18.0"
